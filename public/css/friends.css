@@ -1,0 +1,55 @@
+/* Contenedor para la funcionalidad de añadir amigos */
+.add-friend-container {
+  width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+/* Contenedor para mostrar la lista de amigos */
+.friends-list-container {
+  width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #a53c3c;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+/* Estilos para el formulario de búsqueda/añadir */
+form {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Estilos para los elementos de la lista de amigos */
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 0;
+}
+
+/* Estilos para los campos de entrada de texto */
+input {
+  width: 100%;
+  box-sizing: border-box; /* Asegura que el padding no aumente el ancho total */
+  padding: 10px;
+  /* margin-top: 10px; */
+  /* margin-bottom: 20px; */
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+/* Estilos para los botones */
+button {
+  padding: 10px 10px;
+  margin: 5px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 3px;
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Write a Post - Mini SNS</title>
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/write.css" />
+  </head>
+  <body>
+    <%-include("header") %>
+    <h1>✍️ Write a New Post</h1>
+
+    <!-- Form to submit a new post -->
+    <form action="/write" method="post">
+      <label for="content">Your Post:</label><br />
+      <textarea
+        id="content"
+        name="content"
+        rows="5"
+        cols="40"
+        placeholder="What's on your mind?"
+        required
+      ></textarea
+      ><br /><br />
+
+      <button type="submit">Post</button>
+    </form>
+
+    <br />
+    <!-- Link back to home -->
+     <%-include("footer") %>
+    <!-- <a href="/">← Back to Home</a> -->
+  </body>
+</html>
